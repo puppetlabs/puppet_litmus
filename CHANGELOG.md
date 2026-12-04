@@ -5,6 +5,14 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/) and this project adheres to [Semantic Versioning](http://semver.org).
 
+## [v2.9.0](https://github.com/puppetlabs/puppet_litmus/tree/v2.9.0) - 2026-12-04
+
+[Full Changelog](https://github.com/puppetlabs/puppet_litmus/compare/v2.8.2...v2.9.0)
+
+### Added
+
+- Add Ubuntu 26.04 to the provision_service matrix [#636](https://github.com/puppetlabs/puppet_litmus/pull/636) ([mpdude](https://github.com/mpdude))
+
 ## [v2.8.2](https://github.com/puppetlabs/puppet_litmus/tree/v2.8.2) - 2026-11-16
 
 [Full Changelog](https://github.com/puppetlabs/puppet_litmus/compare/v2.8.1...v2.8.2)
