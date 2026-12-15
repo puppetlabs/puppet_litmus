@@ -65,8 +65,8 @@ RSpec.describe 'matrix_from_metadata_v3' do
         '{"label":"Ubuntu-18.04","provider":"docker","arch":"x86_64","image":"litmusimage/ubuntu:18.04","runner":"ubuntu-22.04"},',
         '{"label":"Ubuntu-22.04","provider":"docker","arch":"x86_64","image":"litmusimage/ubuntu:22.04","runner":"ubuntu-latest"},',
         '{"label":"Ubuntu-22.04-arm","provider":"provision_service","arch":"arm","image":"ubuntu-2204-lts-arm64","runner":"ubuntu-latest"},',
-        '{"label":"Ubuntu-26.04","provider":"docker","arch":"x86_64","image":"litmusimage/ubuntu:26.04","runner":"ubuntu-latest"}',
-        '{"label":"Ubuntu-26.04-arm","provider":"provision_service","arch":"arm","image":"ubuntu-os-cloud/ubuntu-2604-lts-arm64","runner":"ubuntu-latest"}'
+        '{"label":"Ubuntu-26.04","provider":"docker","arch":"x86_64","image":"litmusimage/ubuntu:26.04","runner":"ubuntu-latest"},',
+        '{"label":"Ubuntu-26.04-arm","provider":"provision_service","arch":"arm","image":"ubuntu-os-cloud/ubuntu-2604-lts-arm64","runner":"ubuntu-latest"}',
         '],',
         '"collection":[',
         '"puppetcore8","puppetcore9"',
@@ -109,8 +109,8 @@ RSpec.describe 'matrix_from_metadata_v3' do
         '{"label":"Ubuntu-18.04","provider":"docker","arch":"x86_64","image":"litmusimage/ubuntu:18.04","runner":"ubuntu-22.04"},',
         '{"label":"Ubuntu-22.04","provider":"docker","arch":"x86_64","image":"litmusimage/ubuntu:22.04","runner":"ubuntu-latest"},',
         '{"label":"Ubuntu-22.04-arm","provider":"provision_service","arch":"arm","image":"ubuntu-2204-lts-arm64","runner":"ubuntu-latest"},',
-        '{"label":"Ubuntu-26.04","provider":"docker","arch":"x86_64","image":"litmusimage/ubuntu:26.04","runner":"ubuntu-latest"}',
-        '{"label":"Ubuntu-26.04-arm","provider":"provision_service","arch":"arm","image":"ubuntu-os-cloud/ubuntu-2604-lts-arm64","runner":"ubuntu-latest"}'
+        '{"label":"Ubuntu-26.04","provider":"docker","arch":"x86_64","image":"litmusimage/ubuntu:26.04","runner":"ubuntu-latest"},',
+        '{"label":"Ubuntu-26.04-arm","provider":"provision_service","arch":"arm","image":"ubuntu-os-cloud/ubuntu-2604-lts-arm64","runner":"ubuntu-latest"}',
         '],',
         '"collection":[',
         '"puppetcore8","puppetcore9"',
@@ -152,8 +152,8 @@ RSpec.describe 'matrix_from_metadata_v3' do
         '{"label":"RedHat-10-arm","provider":"provision_service","arch":"arm","image":"rhel-10-arm64","runner":"ubuntu-latest"},',
         '{"label":"Ubuntu-22.04","provider":"docker","arch":"x86_64","image":"litmusimage/ubuntu:22.04","runner":"ubuntu-latest"},',
         '{"label":"Ubuntu-22.04-arm","provider":"provision_service","arch":"arm","image":"ubuntu-2204-lts-arm64","runner":"ubuntu-latest"},',
-        '{"label":"Ubuntu-26.04","provider":"docker","arch":"x86_64","image":"litmusimage/ubuntu:26.04","runner":"ubuntu-latest"}',
-        '{"label":"Ubuntu-26.04-arm","provider":"provision_service","arch":"arm","image":"ubuntu-os-cloud/ubuntu-2604-lts-arm64","runner":"ubuntu-latest"}'
+        '{"label":"Ubuntu-26.04","provider":"docker","arch":"x86_64","image":"litmusimage/ubuntu:26.04","runner":"ubuntu-latest"},',
+        '{"label":"Ubuntu-26.04-arm","provider":"provision_service","arch":"arm","image":"ubuntu-os-cloud/ubuntu-2604-lts-arm64","runner":"ubuntu-latest"}',
         '],',
         '"collection":[',
         '"puppetcore8","puppetcore9"',
@@ -187,8 +187,8 @@ RSpec.describe 'matrix_from_metadata_v3' do
       [
         'matrix={',
         '"platforms":[',
-        '{"label":"Ubuntu-26.04","provider":"docker","arch":"x86_64","image":"litmusimage/ubuntu:26.04","runner":"ubuntu-latest"}',
-        '{"label":"Ubuntu-26.04-arm","provider":"provision_service","arch":"arm","image":"ubuntu-os-cloud/ubuntu-2604-lts-arm64","runner":"ubuntu-latest"}'
+        '{"label":"Ubuntu-26.04","provider":"docker","arch":"x86_64","image":"litmusimage/ubuntu:26.04","runner":"ubuntu-latest"},',
+        '{"label":"Ubuntu-26.04-arm","provider":"provision_service","arch":"arm","image":"ubuntu-os-cloud/ubuntu-2604-lts-arm64","runner":"ubuntu-latest"}',
         '],',
         '"collection":[',
         '"puppetcore8","puppetcore9"',
@@ -272,8 +272,8 @@ RSpec.describe 'matrix_from_metadata_v3' do
         '{"label":"Ubuntu-18.04","provider":"docker","arch":"x86_64","image":"litmusimage/ubuntu:18.04","runner":"ubuntu-22.04"},',
         '{"label":"Ubuntu-22.04","provider":"docker","arch":"x86_64","image":"litmusimage/ubuntu:22.04","runner":"ubuntu-latest"},',
         '{"label":"Ubuntu-22.04-arm","provider":"provision_service","arch":"arm","image":"ubuntu-2204-lts-arm64","runner":"ubuntu-latest"},',
-        '{"label":"Ubuntu-26.04","provider":"docker","arch":"x86_64","image":"litmusimage/ubuntu:26.04","runner":"ubuntu-latest"}',
-        '{"label":"Ubuntu-26.04-arm","provider":"provision_service","arch":"arm","image":"ubuntu-os-cloud/ubuntu-2604-lts-arm64","runner":"ubuntu-latest"}'
+        '{"label":"Ubuntu-26.04","provider":"docker","arch":"x86_64","image":"litmusimage/ubuntu:26.04","runner":"ubuntu-latest"},',
+        '{"label":"Ubuntu-26.04-arm","provider":"provision_service","arch":"arm","image":"ubuntu-os-cloud/ubuntu-2604-lts-arm64","runner":"ubuntu-latest"}',
         '],',
         '"collection":[',
         '"puppetcore8-nightly","puppetcore9-nightly"',
