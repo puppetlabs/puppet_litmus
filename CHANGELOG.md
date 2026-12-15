@@ -5,6 +5,14 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/) and this project adheres to [Semantic Versioning](http://semver.org).
 
+## [v2.10.0](https://github.com/puppetlabs/puppet_litmus/tree/v2.10.0) - 2026-12-15
+
+[Full Changelog](https://github.com/puppetlabs/puppet_litmus/compare/v2.9.0...v2.10.0)
+
+### Added
+
+- (CAT-2972) Add AlmaLinux 10, Rocky 10, OracleLinux 8 and Ubuntu 26.04 arm to provision_service matrix [#638](https://github.com/puppetlabs/puppet_litmus/pull/638) ([david22swan](https://github.com/david22swan))
+
 ## [v2.9.0](https://github.com/puppetlabs/puppet_litmus/tree/v2.9.0) - 2026-12-04
 
 [Full Changelog](https://github.com/puppetlabs/puppet_litmus/compare/v2.8.2...v2.9.0)
