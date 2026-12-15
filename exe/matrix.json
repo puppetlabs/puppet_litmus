@@ -13,7 +13,8 @@
         "provision_service": {
             "AlmaLinux": {
                 "8": { "x86_64": "almalinux-cloud/almalinux-8" },
-                "9": { "x86_64": "almalinux-cloud/almalinux-9" }
+                "9": { "x86_64": "almalinux-cloud/almalinux-9" },
+                "10": { "x86_64": "almalinux-cloud/almalinux-10", "arm": "almalinux-cloud/almalinux-10-arm64" }
             },
             "CentOS": {
                 "7": { "x86_64": "centos-7" },
@@ -22,7 +23,11 @@
             },
             "Rocky": {
                 "8": { "x86_64": "rocky-linux-cloud/rocky-linux-8" },
-                "9": { "x86_64": "rocky-linux-cloud/rocky-linux-9" }
+                "9": { "x86_64": "rocky-linux-cloud/rocky-linux-9" },
+                "10": { "x86_64": "rocky-linux-cloud/rocky-linux-10", "arm": "rocky-linux-cloud/rocky-linux-10-arm64" }
+            },
+            "OracleLinux": {
+                "8": { "x86_64": "oracle-linux-cloud/oracle-linux-8", "arm": "oracle-linux-cloud/oracle-linux-8-arm64" }
             },
             "Debian": {
                 "10": { "x86_64": "debian-10" },
@@ -44,7 +49,7 @@
                 "20.04": { "x86_64": "ubuntu-os-pro-cloud/ubuntu-pro-2004-lts" },
                 "22.04": { "x86_64": "ubuntu-2204-lts", "arm": "ubuntu-2204-lts-arm64" },
                 "24.04": { "x86_64": "ubuntu-os-cloud/ubuntu-2404-lts-amd64", "arm": "ubuntu-2404-lts-arm64" },
-                "26.04": { "x86_64": "ubuntu-os-cloud/ubuntu-2604-lts-amd64" }
+                "26.04": { "x86_64": "ubuntu-os-cloud/ubuntu-2604-lts-amd64", "arm": "ubuntu-os-cloud/ubuntu-2604-lts-arm64" }
             },
             "Windows": {
                 "2016": { "x86_64": "windows-2016" },
