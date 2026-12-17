@@ -70,11 +70,13 @@
             },
             "Rocky": {
                 "8": { "x86_64": "litmusimage/rockylinux:8" },
-                "9": { "x86_64": "litmusimage/rockylinux:9" }
+                "9": { "x86_64": "litmusimage/rockylinux:9" },
+                "10": { "x86_64": "litmusimage/rockylinux:10" }
             },
             "AlmaLinux": {
                 "8": { "x86_64": "litmusimage/almalinux:8" },
-                "9": { "x86_64": "litmusimage/almalinux:9" }
+                "9": { "x86_64": "litmusimage/almalinux:9" },
+                "10": { "x86_64": "litmusimage/almalinux:10" }
             },
             "Debian": {
                 "10": { "x86_64": "litmusimage/debian:10" },
