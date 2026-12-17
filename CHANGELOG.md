@@ -5,7 +5,15 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/) and this project adheres to [Semantic Versioning](http://semver.org).
 
-## [v2.10.0](https://github.com/puppetlabs/puppet_litmus/tree/v2.10.0) - 2026-12-15
+## [v2.10.1](https://github.com/puppetlabs/puppet_litmus/tree/v2.10.1) - 2026-12-17
+
+[Full Changelog](https://github.com/puppetlabs/puppet_litmus/compare/v2.10.0...v2.10.1)
+
+### Fixed
+
+- (CAT-2972) Add AlmaLinux 10 and Rocky 10 litmusimage docker entries [#640](https://github.com/puppetlabs/puppet_litmus/pull/640) ([david22swan](https://github.com/david22swan))
+
+## [v2.10.0](https://github.com/puppetlabs/puppet_litmus/tree/v2.10.0) - 2026-12-16
 
 [Full Changelog](https://github.com/puppetlabs/puppet_litmus/compare/v2.9.0...v2.10.0)
 
@@ -991,21 +999,4 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/) a
 
 ## [0.1.0](https://github.com/puppetlabs/puppet_litmus/tree/0.1.0) - 2019-04-29
 
-[Full Changelog](https://github.com/puppetlabs/puppet_litmus/compare/0.0.1...0.1.0)
-
-### Changed
-
-- (FM-7470) change method names, use upload_file [#91](https://github.com/puppetlabs/puppet_litmus/pull/91) ([tphoney](https://github.com/tphoney))
-
-### Added
-
-- (FM-7891) separate serverspec helpers and add unit [#90](https://github.com/puppetlabs/puppet_litmus/pull/90) ([tphoney](https://github.com/tphoney))
-- (feat) changelog-generator working with litmus [#87](https://github.com/puppetlabs/puppet_litmus/pull/87) ([tphoney](https://github.com/tphoney))
-
-### Fixed
-
-- (FM-7981) raise in provision_list if one fails [#93](https://github.com/puppetlabs/puppet_litmus/pull/93) ([tphoney](https://github.com/tphoney))
-
-## [0.0.1](https://github.com/puppetlabs/puppet_litmus/tree/0.0.1) - 2019-04-15
-
-[Full Changelog](https://github.com/puppetlabs/puppet_litmus/compare/d95f233cfb3ac737c841d10eae3796d35af62d3e...0.0.1)
+[Full Changelog](https://github.com/puppetlabs/puppet_litmus/compare/d95f233cfb3ac737c841d10eae3796d35af62d3e...0.1.0)
